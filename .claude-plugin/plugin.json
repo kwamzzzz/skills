@@ -1,0 +1,10 @@
+{
+  "name": "kwamzzzz-skills",
+  "version": "1.0.0",
+  "description": "Professional Excel design, plus small engineering and productivity skills for Claude Code.",
+  "author": { "name": "kwamzzzz", "url": "https://github.com/kwamzzzz" },
+  "repository": "https://github.com/kwamzzzz/skills",
+  "license": "MIT",
+  "keywords": ["excel", "skills", "claude-code", "design"],
+  "skills": ["./skills/engineering/app-checks","./skills/engineering/create-verification-skill","./skills/engineering/eval-playbook","./skills/engineering/house-style","./skills/engineering/mistake-to-rule","./skills/engineering/show-proof","./skills/excel/professional-excel-design","./skills/productivity/call-notebooklm","./skills/productivity/matter-file-organiser"]
+}

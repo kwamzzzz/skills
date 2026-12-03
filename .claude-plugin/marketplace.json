@@ -1,0 +1,14 @@
+{
+  "name": "kwamzzzz",
+  "owner": { "name": "kwamzzzz", "url": "https://github.com/kwamzzzz" },
+  "description": "kwamzzzz's agent skills as a Claude Code plugin.",
+  "plugins": [
+    {
+      "name": "kwamzzzz-skills",
+      "source": "./",
+      "description": "Professional Excel design, plus small engineering and productivity skills.",
+      "category": "productivity",
+      "keywords": ["excel", "skills", "design"]
+    }
+  ]
+}
