@@ -6,5 +6,5 @@
   "repository": "https://github.com/kwamzzzz/skills",
   "license": "MIT",
   "keywords": ["excel", "skills", "claude-code", "design"],
-  "skills": ["./skills/engineering/app-checks","./skills/engineering/create-verification-skill","./skills/engineering/eval-playbook","./skills/engineering/house-style","./skills/engineering/mistake-to-rule","./skills/engineering/show-proof","./skills/excel/professional-excel-design","./skills/productivity/call-notebooklm","./skills/productivity/matter-file-organiser"]
+  "skills": ["./skills/engineering/app-checks","./skills/engineering/create-verification-skill","./skills/engineering/eval-playbook","./skills/engineering/house-style","./skills/engineering/mistake-to-rule","./skills/engineering/show-proof","./skills/engineering/structure-project","./skills/engineering/structure-project-retro","./skills/excel/professional-excel-design","./skills/productivity/call-notebooklm","./skills/productivity/matter-file-organiser"]
 }

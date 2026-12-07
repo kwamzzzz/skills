@@ -34,6 +34,8 @@ I want to track my savings and debts monthly.
 | [show-proof](skills/engineering/show-proof) | Make Claude prove every claim with saved evidence. |
 | [create-verification-skill](skills/engineering/create-verification-skill) | Make a skill that runs your app and proves a change works. |
 | [eval-playbook](skills/engineering/eval-playbook) | Test a skill change blind before you keep it. |
+| [structure-project](skills/engineering/structure-project) | Set up a new project's folders and a short filing guide from the agreed plan, before building. |
+| [structure-project-retro](skills/engineering/structure-project-retro) | Reorganise an existing project safely: trace what depends on each path, propose, wait for approval, then verify. |
 
 ## Productivity
 
