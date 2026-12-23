@@ -1,6 +1,6 @@
 ---
 name: create-verification-skill
-description: Generate a project-local verification skill (.claude/skills/verify-<app>/) that launches one of the user's apps, drives it the way a user does, and captures proof that a change works, plus a feature map listing every user-facing feature and how to prove it. Use when the user says "create a verification skill", "make a verify skill for this app", "how do we prove this app works", or when an app has no repeatable way to prove behaviour in the real app. Also use "update the verify skill" / "audit the verify skill" to keep an existing one honest.
+description: Generate a project-local verification skill (.claude/skills/verify-APP/) that launches one of the user's apps, drives it the way a user does, and captures proof that a change works, plus a feature map listing every user-facing feature and how to prove it. Use when the user says "create a verification skill", "make a verify skill for this app", "how do we prove this app works", or when an app has no repeatable way to prove behaviour in the real app. Also use "update the verify skill" / "audit the verify skill" to keep an existing one honest.
 ---
 
 # Create a verification skill
@@ -54,7 +54,7 @@ Then add one line to the app's CLAUDE.md (and AGENTS.md if it exists): "To prove
 The map rots as the app changes. When the user asks to update or audit it:
 
 1. Fix the index: missing, extra, duplicate or dead feature files.
-2. For each feature file, read the source behind it (one read-only subagent per feature works well for big apps) and flag drift with file citations.
+2. Read the source behind each feature file yourself and flag drift with file citations. Only if the user has authorised separate agents for this work may you divide the read-only checks among helpers within the approved limit.
 3. Drive every feature live at least once. Doctor before the first drive and after any failed one.
 4. Triage each problem: wrong description is doc drift (fix the map); working behaviour the harness can't drive is a harness gap (fix the skill); behaviour that's actually broken is a product bug (report it, never paper over it in the map).
 5. Edit only the verify skill's own folder. Report the outcome as **clean**, **changed** (what you fixed) or **blocked** (exactly what stopped you).

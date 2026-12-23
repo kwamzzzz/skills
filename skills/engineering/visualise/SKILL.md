@@ -44,7 +44,7 @@ Everything you can draw is in the kit: [KIT.md](KIT.md). Read it first. It lists
    - handovers: from, to, gate, packets, gateNote, and the screenshot at the gate
    - review ideas: the count split into number, total, apps and the rest
 
-6. **Write your patch** as `visuals-<part id>.json`: `{"<card id>": {fields…}, "part:<part id>": {"short": "…"}}`. The caller merges patches with `scripts/merge.py <checklist.json> visuals-*.json`.
+6. **Write your patch** as `visuals-<part id>.json`: `{"<card id>": {fields…}, "part:<part id>": {"short": "…"}}`. Check all IDs and fields before saving. If a patch is rejected, correct the patch and retry against the unchanged original. The caller merges patches with `scripts/merge.py <checklist.json> visuals-*.json`.
 
 7. **Look at every card you made.**
    - Build the page with the caller's build script. Merge your patch into a private copy of the checklist first (`cp checklist.json mine.json`, then `merge.py mine.json visuals-<part>.json`). For app-first-principles, build with `scripts/build_page.py mine.json mine.html --draft`. It rejects broken picture fields; `--draft` lets other helpers' unfinished cards through.

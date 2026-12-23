@@ -6,6 +6,8 @@ disable-model-invocation: true
 
 # Structure project (retro)
 
+For existing documents, inventory every file before proposing moves. Keep uncertain items in place. Flag possible duplicates without deleting them. Show old and new paths, missing destination folders and affected references. After explicit approval, log each move and check references. Stop on conflicts. For an approved rollback, check that the old paths are free and reverse the logged moves in reverse order.
+
 Make an existing project easier to navigate without breaking anything that depends on where files sit today. Every path is a possible **dependency**: code, docs, scripts, tests, deployment, URLs and links held outside the project.
 
 The approval gate is the core of this skill. Steps 1–3 change nothing. Steps 4–6 apply only what the user explicitly approved.

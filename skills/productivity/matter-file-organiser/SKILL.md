@@ -165,7 +165,7 @@ silently creates a nested folder; replace it with ` - `.
 ## Scaling up (large or version-heavy folders)
 
 When the folder is big (50+ files), has tangled draft histories, or the right
-taxonomy is genuinely arguable, get more rigour by orchestrating subagents:
+taxonomy is genuinely arguable, do the classification, alternative layouts and final review yourself in separate passes. Only if the user has authorised separate agents for this work and approved their access to these documents may you use the following options within that permission:
 
 - **Read in parallel** — one agent per ambiguous document to classify true
   version/status/maturity from full text (resolves "which v4.1 is real?").

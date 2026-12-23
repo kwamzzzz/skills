@@ -15,7 +15,7 @@ Package manager (npm, pnpm, bun), framework (static, Vite + React, Next), TypeSc
 
 - Flat config `eslint.config.js` with `@eslint/js` recommended.
 - TypeScript: `typescript-eslint` strict, and `tsc --noEmit` in `check`. React: `eslint-plugin-react-hooks`.
-- No-build sites whose scripts share globals: read the shared names from the files (see globe.com's `topLevelNames`) instead of a hand-kept list.
+- No-build sites whose scripts share globals: read the shared names from the files instead of a hand-kept list.
 - Each mistake that has happened twice becomes a rule whose message names the fix (`no-restricted-syntax` / `no-restricted-imports` with `message`). Use the `mistake-to-rule` skill.
 - Fix what the first run finds, or show the user each finding; never silence a rule to get green.
 
@@ -28,7 +28,7 @@ Package manager (npm, pnpm, bun), framework (static, Vite + React, Next), TypeSc
 ## 4. One `check` and the pre-commit hook
 
 - `package.json` scripts: `lint`, `test`, and `check` running every check in order (lint, typecheck, tests, any repo checks).
-- Pre-commit hook runs `npm run check`. If the app already uses Husky, use the `setup-pre-commit` skill; otherwise a plain `tools/pre-commit` plus `tools/install-hooks.sh` (globe.com's).
+- Make the active pre-commit hook run the project's check command and propagate failure. Preserve existing Husky or custom steps. If no hook exists, add a versioned hook with a documented installation step.
 - `.gitignore`: `node_modules/`, `test-results/`, `playwright-report/`.
 
 ## 5. Steering
@@ -39,5 +39,5 @@ In `AGENTS.md` (with `CLAUDE.md` containing `@AGENTS.md`): the `check` command, 
 
 - `npm run check` passes.
 - Break one thing on purpose for each kind of check (a name used before it is declared, a feature a test covers), confirm `check` goes red with a useful message, then restore it and confirm `git diff` shows nothing left over.
-- Run the pre-commit hook once directly.
+- In a disposable copy, verify the active hook blocks a commit with a planted fault and allows a clean commit. Confirm existing steps still run.
 - Report: what each check covers, the deliberate breaks and how they failed, anything skipped and why, and the VS Code extensions that show the same results (`dbaeumer.vscode-eslint`, `ms-playwright.playwright`).

@@ -11,6 +11,10 @@ A skill edit affects every future session, so test it like the experiment it is.
 
 **You own the experiment design. Plan, blind, run, synthesize.**
 
+## Permission before execution
+
+Estimate the number of candidates, judges and expected cost before running anything. Only if the user has authorised separate agents for this work may you start candidates or judges, within the agreed budget. Without approval, prepare the rubric and run a solo check if useful. Label it self-checked and stop before the blind experiment. Do not claim an independent result.
+
 ## Blinding rules (non-negotiable)
 
 - No `eval`, `test`, `judge`, `experiment`, `rubric`, `score`, `compare`, `benchmark`, `candidate`, `variant` or `arena` in any folder, file or prompt a candidate sees.
@@ -26,7 +30,7 @@ A skill edit affects every future session, so test it like the experiment it is.
 1. **Frame.** Say what's under test (old vs new version of which skill) and what success looks like. Write a rubric of 3 to 6 concrete criteria. The rubric is for the judge only.
 2. **Build sanitized workspaces.** One folder per candidate in the scratchpad directory, each a realistic project with the version under test in place. Put the skill where an organic task would find it, e.g. the project's `.claude/skills/<name>/SKILL.md` with a line in its `CLAUDE.md` pointing to it, plus any files the task needs (a draft memo, a small app, a messy folder). Workspaces for the two versions are identical apart from the skill.
 3. **Write one organic prompt.** What the user would type, e.g. "proofread the memo in ~/…/harbour-notes before I send it to the client". Same prompt for every candidate, changing only the folder path.
-4. **Run the candidates in parallel.** One message, several Agent calls, so they run at the same time. Use the same model for both versions (otherwise you're testing the model, not the skill), and 2 or 3 runs per version when the behaviour is noisy. Tell the user the rough cost before running more than 6 agents.
+4. **Run the candidates in parallel.** One message, several Agent calls, so they run at the same time. Use the same model for both versions (otherwise you're testing the model, not the skill), and 2 or 3 runs per version when the behaviour is noisy. Obtain fresh approval before exceeding the agreed limit.
 5. **Run one blinded judge.** A different model from the candidates (e.g. candidates on `opus`, judge on `sonnet` or `fable`). Give it the rubric and every output under neutral labels in shuffled order. Keep the label-to-version key to yourself.
 6. **Check the chain from transcripts, not self-report.** Subagent transcripts are at `~/.claude/projects/<project-slug>/<session-id>/subagents/agent-<id>.jsonl` for this session only; never read other sessions or projects. For each candidate, list the files it actually opened (Read calls, `cat`/`sed`, Skill loads) and whether it really followed the skill. A candidate that never opened the skill tells you about the skill's description, not its body.
 7. **Read every output yourself** end to end and compare with the judge's verdict. If you disagree, suspect the rubric before your own judgment, and say so.

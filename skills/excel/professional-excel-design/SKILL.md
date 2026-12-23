@@ -1,6 +1,6 @@
 ---
 name: professional-excel-design
-description: Make an Excel workbook look professional the way The Office Lab does, sized to the job: a light tidy, a designed report, or a reusable tool (six rules — structure, noise, sections, clarity, colour, contrast). Use when making an Excel report, dashboard or KPI workbook, a budget, tracker or planner people reuse, cleaning up a messy spreadsheet, or when the user asks for "professional", "clean" or "Office Lab" Excel design. Not for the "retro" look (that's retro-excel-style).
+description: "Make an Excel workbook look professional the way The Office Lab does, sized to the job: a light tidy, a designed report, or a reusable tool (six rules — structure, noise, sections, clarity, colour, contrast). Use when making an Excel report, dashboard or KPI workbook, a budget, tracker or planner people reuse, cleaning up a messy spreadsheet, or when the user asks for \"professional\", \"clean\" or \"Office Lab\" Excel design. Not for the \"retro\" look (that's retro-excel-style)."
 ---
 
 # Professional Excel design (The Office Lab workflow)

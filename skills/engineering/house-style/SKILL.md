@@ -1,6 +1,6 @@
 ---
 name: house-style
-description: A house style for every web app you build - the rules your apps always follow (consistency, polish, no stacked versions, shared pieces, no needless polling) and the bugs that must never ship again. Use when the user says "set up house style" (new or existing app: writes the rules file into the repo), "house style check" (while building: checks what changed), "house style audit" or "run preflight" (app done: every rule across the whole app), or when the user reports a new "this should never happen" bug or a new standing rule and asks to add it.
+description: "A house style for every web app you build - the rules your apps always follow (consistency, polish, no stacked versions, shared pieces, no needless polling) and the bugs that must never ship again. Use when the user says \"set up house style\" (new or existing app: writes the rules file into the repo), \"house style check\" (while building: checks what changed), \"house style audit\" or \"run preflight\" (app done: every rule across the whole app), or when the user reports a new \"this should never happen\" bug or a new standing rule and asks to add it."
 ---
 
 # House style

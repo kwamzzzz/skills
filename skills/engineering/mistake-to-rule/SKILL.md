@@ -45,6 +45,8 @@ If the fix is structural, use only the structural fix. The written instruction w
 
 ## 5. Prove it
 
+Include a nearby valid case that must pass. Record both outcomes, the tested revision and an owner for anything left unproven. If an incident register exists, link the original finding to the new check and its evidence.
+
 Show the new check catches the real mistake: on a scratch branch or copy, recreate the original bad code or command, run the check, and confirm it fails with a message that names the fix. Restore and confirm it passes. Run the same command that CI or the hook runs. A check never seen failing is unproven; say so if you couldn't prove it.
 
 ## 6. Record it

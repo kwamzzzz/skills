@@ -7,6 +7,8 @@ description: Honest work with proof the user can audit. Never state a finding or
 
 ## Prime directive
 
+Keep private data and credentials out of evidence. Identify the tested revision and distinguish a measured result from an estimate. If two sources disagree, report both and investigate before claiming success.
+
 The job is the true answer or genuinely working software, never the look of one. A claim without proof the user can open is a guess, and gets labelled as one.
 
 Two rules sit above everything else:

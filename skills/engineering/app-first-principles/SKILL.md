@@ -42,7 +42,7 @@ When you find a new Shared piece (settings, file import, notifications...), writ
 
 ## 3. Research each Part
 
-For each Part, check the Library first: `library/kinds/<kind>.md` in the live skill folder (`~/.claude/skills/app-first-principles/`). If it exists and its `researched:` date is under 6 months old, reuse it and only research what this app adds. Otherwise research it, as below. For several Deep Parts, dispatch one subagent per Part with this section and [research.md](research.md), and merge their results.
+For each Part, check the Library first: `library/kinds/<kind>.md` in the live skill folder (`~/.claude/skills/app-first-principles/`). If it exists and its `researched:` date is under 6 months old, reuse it and only research what this app adds. Otherwise research it, as below. Research each Deep Part yourself using this section and [research.md](research.md). Only if the user has authorised separate agents for this work may you delegate Parts within the agreed limit. Merge the results.
 
 1. **Leading apps**: the 5 most-reviewed apps of that kind on the platforms that matter, plus any the user named. How to find them: [research.md](research.md).
 2. **Fundamentals**: the 4–8 jobs the person is trying to get done, in their words, in the order they do them (for a video editor: bring clips in, cut out the bad bits, put them in order, add music and text, export, share). Fundamentals come from the person's situation, not from feature lists.
@@ -75,7 +75,7 @@ The user isn't technical and needs to see each item, not read about it. Every ca
 - a stack of review quotes with the demand count
 
 1. **Write the checklist JSON** ([page.md](page.md)), with the proof folder next to it.
-2. **Hand it to the `visualise` skill.** Dispatch one subagent per Deep Part, one for all the Light and Shared Parts, and one for the Joins, side by side. Brief each with:
+2. **Hand it to the `visualise` skill.** Work through each Deep Part, the Light and Shared Parts together, then the Joins. Do this yourself unless the user explicitly asks you to delegate this stage. Stay within the approved limit. For each group use:
    - the `visualise` skill's path
    - the checklist and proof paths
    - its Parts

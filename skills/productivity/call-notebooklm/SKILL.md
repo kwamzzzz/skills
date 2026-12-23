@@ -5,7 +5,7 @@ description: Extract the full text of a link or large file through NotebookLM (Y
 
 # Call NotebookLM
 
-NotebookLM does the heavy lifting: it reads the source, and you pull its raw text back. Run plain `nlm` (default profile = the user's main account). This is separate from the `notebooklm` skill's research-account wrapper.
+NotebookLM does the heavy lifting: it reads the source, and you pull its raw text back. Run plain `nlm` (default profile = the user's main account). Confirm the account and the user's permission to send this source to NotebookLM before uploading. If either is unclear, stop and ask.
 
 ## Steps
 

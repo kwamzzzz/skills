@@ -12,6 +12,8 @@ The decisions are already made. You turn them into folders and a **routing guide
 
 ## Rules
 
+For document and media projects, map references, versions and shared locations. Skip build and deployment questions that do not apply. Keep placeholders out of folders that ship to users.
+
 - **Reuse.** The brief, glossary, decisions and agent instructions that exist are the single source of truth. Point at them; never write a second glossary, a second instructions file, or a copy of a feature map.
 - **Earn every folder.** Create a folder only when something goes in it now or the brief names it. No empty categories to match a template.
 - **Root stays browsable**: entry docs plus the files the chosen tools require at the root.

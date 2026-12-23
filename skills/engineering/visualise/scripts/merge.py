@@ -5,7 +5,8 @@
 
 A patch is {"<item, join or opportunity id>": {fields}, "part:<part id>": {"short": "..."}}.
 Fields are added to (or replace those on) the matching card; nothing else changes.
-Lists every id that matched nothing, and exits 1 if there were any.
+Every card is checked before anything is saved. If any id matches nothing, or its fields
+aren't a set of fields, it lists them, leaves the checklist exactly as it was and exits 1.
 """
 import json
 import sys
@@ -22,16 +23,16 @@ for p in d.get("parts", []):
         cards[it.get("id")] = it
 for j in d.get("joins", []):
     cards[j.get("id")] = j
-unknown, n = [], 0
-for f in sys.argv[2:]:
-    for cid, fields in json.loads(Path(f).read_text()).items():
-        if cid not in cards:
-            unknown.append(f"{f}: {cid}")
-            continue
-        cards[cid].update(fields)
-        n += 1
-path.write_text(json.dumps(d, ensure_ascii=False, indent=1))
-print(f"Merged {n} cards into {path}")
+changes = [(f, cid, fields) for f in sys.argv[2:] for cid, fields in json.loads(Path(f).read_text()).items()]
+unknown = [f"{f}: {cid}" for f, cid, _ in changes if cid not in cards]
+wrong = [f"{f}: {cid}" for f, cid, fields in changes if not isinstance(fields, dict)]
 if unknown:
     print("No card with these ids:", *unknown, sep="\n  ")
-    sys.exit(1)
+if wrong:
+    print('These need fields, like {"short": "..."}:', *wrong, sep="\n  ")
+if unknown or wrong:
+    sys.exit(f"Nothing was saved. {path} is unchanged.")
+for _, cid, fields in changes:
+    cards[cid].update(fields)
+path.write_text(json.dumps(d, ensure_ascii=False, indent=1))
+print(f"Merged {len(changes)} cards into {path}")
